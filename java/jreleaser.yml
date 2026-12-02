@@ -135,6 +135,7 @@ distributions:
       iconUrl: https://cucumber.io/img/logo.svg
       repository:
         active: RELEASE
+        tagName: '{{chocolateyPackageName}}-{{tagName}}'
       remoteBuild: true
       skipTemplates:
         - .github/workflows/push.yml.tpl
