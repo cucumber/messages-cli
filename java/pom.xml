@@ -17,7 +17,7 @@
     <url>https://github.com/cucumber/messages-cli</url>
 
     <properties>
-        <maven.compiler.release>21</maven.compiler.release>
+        <maven.compiler.release>25</maven.compiler.release>
 
         <app.main-class>io.cucumber.messages.cli.CucumberMessagesCli</app.main-class>
         <app.main-module>io.cucumber.messages.cli</app.main-module>
@@ -316,35 +316,35 @@
                         <configuration>
                             <pkgs>
                                 <pkg>
-                                    <name>temurin-21-linux-x86_64</name>
+                                    <name>temurin-25-linux-x86_64</name>
                                     <distribution>temurin</distribution>
                                     <platform>linux-x86_64</platform>
                                     <version>${maven.compiler.release}</version>
                                     <archiveType>tar.gz</archiveType>
                                 </pkg>
                                 <pkg>
-                                    <name>temurin-21-linux-aarch64</name>
+                                    <name>temurin-25-linux-aarch64</name>
                                     <distribution>temurin</distribution>
                                     <platform>linux-aarch64</platform>
                                     <version>${maven.compiler.release}</version>
                                     <archiveType>tar.gz</archiveType>
                                 </pkg>
                                 <pkg>
-                                    <name>temurin-21-osx-x86_64</name>
+                                    <name>temurin-25-osx-x86_64</name>
                                     <distribution>temurin</distribution>
                                     <platform>osx-x86_64</platform>
                                     <version>${maven.compiler.release}</version>
                                     <archiveType>tar.gz</archiveType>
                                 </pkg>
                                 <pkg>
-                                    <name>temurin-21-osx-aarch64</name>
+                                    <name>temurin-25-osx-aarch64</name>
                                     <distribution>temurin</distribution>
                                     <platform>osx-aarch64</platform>
                                     <version>${maven.compiler.release}</version>
                                     <archiveType>tar.gz</archiveType>
                                 </pkg>
                                 <pkg>
-                                    <name>temurin-21-windows-x86_64</name>
+                                    <name>temurin-25-windows-x86_64</name>
                                     <distribution>temurin</distribution>
                                     <platform>windows-x86_64</platform>
                                     <version>${maven.compiler.release}</version>
