@@ -6,14 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
-### Fixed
-- Tag Chocolatey releases with package name and version.
 
+## [0.4.0] - 2026-12-07
 ### Added
 - Add `pretty` command to write a rich formatting of Cucumber and results.
 
 ### Changed
 - Strip debug symbols to optimize distribution size ([#41](https://github.com/cucumber/messages-cli/pull/65))
+
+### Fixed
+- Tag Chocolatey releases with package name and version.
 
 ## [0.3.5] - 2026-09-23
 ### Changed
@@ -113,7 +115,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Initial release
 
-[Unreleased]: https://github.com/cucumber/messages-cli/compare/v0.3.5...HEAD
+[Unreleased]: https://github.com/cucumber/messages-cli/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/cucumber/messages-cli/compare/v0.3.5...v0.4.0
 [0.3.5]: https://github.com/cucumber/messages-cli/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/cucumber/messages-cli/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/cucumber/messages-cli/compare/v0.3.2...v0.3.3
