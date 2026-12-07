@@ -140,5 +140,4 @@ distributions:
       skipTemplates:
         - .github/workflows/push.yml.tpl
         - .github/workflows/trigger.yml.tpl
-
-
+        - .github/workflows/choco.yml.tpl
